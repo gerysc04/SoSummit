@@ -1,0 +1,16 @@
+* {
+  box-sizing: border-box;
+  margin : 0;
+  padding : 0;
+}
+
+#root {
+  height:100vh;
+  font-family: poppins;
+}
+
+.leaflet-container
+{
+    height: 89.7vh;
+    width: 79.9vw;
+  }

@@ -1,0 +1,15 @@
+import * as React from 'react';
+
+import classes from './UserInfo.module.css';
+
+function UserInfo({ user, active }: { user: string, active: boolean }): React.ReactNode {
+  return (
+    <>
+      <div className={classes.userItem} >
+        <p>{user} {active && <span>🟢</span> }</p>
+      </div>
+    </>
+  );
+}
+
+export default UserInfo;

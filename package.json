@@ -1,0 +1,25 @@
+{
+  "name": "sosumit",
+  "version": "1.0.0",
+  "description": "npm for root directory",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@expo/vector-icons": "^13.0.0",
+    "aos": "^2.3.4",
+    "commitizen": "^4.3.0",
+    "eslint": "^8.56.0"
+  },
+  "devDependencies": {
+    "cz-conventional-changelog": "^3.3.0"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  }
+}
